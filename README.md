@@ -1,9 +1,9 @@
-# 2D Platformer (Working Title)
+# Jump 'n' Run (Working Title)
 
 A classic 2D platformer built solo in Unity/C#.
 
 ## Play it
-[link when published]
+https://jsnaggy.itch.io/jump-n-run 
 
 ## How to play
 - WASD or Arrow Keys to move
